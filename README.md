@@ -17,7 +17,7 @@ An interactive, console-based Hangman word-guessing game built in Python featuri
 
 ## How to Run
 ```bash
-git clone https://github.com
+git clone https://github.com/kenenisabebe15-sudo/CodeAlpha_HangmanGame.git
 cd CodeAlpha_HangmanGame
 python hangman.py
 ```
